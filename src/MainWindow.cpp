@@ -49,12 +49,6 @@ MainWindow::MainWindow(QWidget *parent) : QWidget(parent)
 
     mainLayout = new QVBoxLayout(this); 
 
-    header = new QLabel("MDEZ++", this);
-    
-    QFont headerFont("Arial", 16, QFont::Bold);
-    header->setFont(headerFont);
-    header->setAlignment(Qt::AlignmentFlag::AlignCenter);
-
     menuBar = new QMenuBar(this);
 
     fileMenu = new QMenu(this);
@@ -370,7 +364,6 @@ MainWindow::MainWindow(QWidget *parent) : QWidget(parent)
     statusBar->addWidget(statusSpacer3, 1); // Expands
     statusBar->addWidget(pathLabel);
  
-    mainLayout->addWidget(header);
     mainLayout->addWidget(menuBar);
     mainLayout->addWidget(tabsLayout, 1);
     mainLayout->addWidget(statusBar);

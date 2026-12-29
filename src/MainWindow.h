@@ -77,7 +77,6 @@ private slots:
 
 private:
   QVBoxLayout *mainLayout;
-  QLabel *header;
   QMenuBar *menuBar;
   QMenu *fileMenu;
   QMenu *editMenu;
