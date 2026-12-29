@@ -45,6 +45,11 @@ MDEZ++ (mdez) is an open-source, lightweight, cross-platform C++20 and Qt GUI Ma
         </screenshot>
     </screenshots>
     <releases>
+        <release version="0.17.0" date="2026-12-29">
+            <description>
+                <p>Header at top of MDEZ++ removed</p>
+            </description>
+        </release>
         <release version="0.15.0" date="2026-10-26">
             <description>
                 <p>Multiple document support has been added to MDEZ++</p>
